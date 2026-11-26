@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Interactive project demonstrations by Akram Benamrane.">
+    <title>Project Demos · Akram Benamrane</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html">Akram Benamrane</a>
+      <nav aria-label="Site">
+        <a href="https://portfolio-main-akram00000s-projects.vercel.app/#projects">Portfolio</a>
+        <a href="https://github.com/Akram00000">GitHub</a>
+      </nav>
+    </header>
+    <main>
+      <section id="catalog" aria-labelledby="catalog-title">
+        <div class="intro">
+          <h1 id="catalog-title">Project demos</h1>
+          <p>Try a small example from each project. Each demo identifies the data and implementation it uses.</p>
+        </div>
+        <div class="cards" id="demo-cards"></div>
+      </section>
+      <section id="detail" hidden aria-labelledby="demo-title">
+        <a class="back" href="./index.html">← All demos</a>
+        <div class="intro">
+          <p class="category" id="demo-category"></p>
+          <h1 id="demo-title" tabindex="-1"></h1>
+          <p id="demo-description"></p>
+          <div class="actions" id="demo-links"></div>
+        </div>
+        <section class="panel" aria-labelledby="exercise-title">
+          <div class="panel-head">
+            <h2 id="exercise-title"></h2>
+            <p id="exercise-description"></p>
+          </div>
+          <form id="scenario-form">
+            <label for="scenario" id="scenario-label"></label>
+            <select id="scenario" name="scenario"></select>
+            <button type="submit" id="run">Run example</button>
+          </form>
+          <div id="result" class="result" aria-live="polite"></div>
+        </section>
+        <section class="panel media" id="media" hidden>
+          <div class="panel-head">
+            <h2 id="media-title"></h2>
+            <p id="media-description"></p>
+          </div>
+          <div id="media-content"></div>
+        </section>
+      </section>
+      <noscript><p>Enable JavaScript to use the interactive demos.</p></noscript>
+    </main>
+  </body>
+</html>
